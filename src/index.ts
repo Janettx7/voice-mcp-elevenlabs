@@ -486,7 +486,7 @@ function createVoiceServer(env: Env, origin: string): McpServer {
 
       if (result.success && result.bytes) {
         // 音频存 KV、结果只带链接：base64 塞进结果会被宿主按 token 计，长句直接超限
-        if (env.VOICE_AUDIO) {
+       if (env.VOICE_AUDIO && text.length > 120) {
           const id = crypto.randomUUID();
           await env.VOICE_AUDIO.put(id, result.bytes, { expirationTtl: AUDIO_TTL_SECONDS });
           return {
