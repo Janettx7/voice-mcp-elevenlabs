@@ -7,7 +7,7 @@
     "enabled": true
   },
   "kv_namespaces": [
-    { "binding": "VOICE_AUDIO", "id": "edccd3ed11c2448280435935695aca35" }
+    { "binding": "VOICE_AUDIO", "id": "80aeeb00d8414fe29038b4b28c234760" }
   ],
   "alias": {
     "ai": "./src/shim-ai.ts"
